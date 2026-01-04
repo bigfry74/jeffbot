@@ -1,0 +1,41 @@
+{
+  "name": "funny-bot",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:push": "drizzle-kit push",
+    "db:push:local": "DATABASE_URL=postgres://jeff:password123@localhost:5432/jeff_memory drizzle-kit push"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "^0.0.52",
+    "@atproto/api": "^0.18.9",
+    "ai": "^3.4.33",
+    "dotenv": "^16.6.1",
+    "drizzle-orm": "^0.33.0",
+    "next": "14.2.15",
+    "postgres": "^3.4.7",
+    "react": "^18",
+    "react-dom": "^18",
+    "uuid": "^13.0.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/pg": "^8.11.10",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "@types/uuid": "^10.0.0",
+    "autoprefixer": "^10.4.20",
+    "drizzle-kit": "^0.24.2",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.15",
+    "postcss": "^8",
+    "tailwindcss": "^3",
+    "tsx": "^4.19.1",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,12 @@
+node_modules
+.next
+.git
+.env
+scripts
+standalone
+*.ts
+!app/**/*.ts
+!app/**/*.tsx
+!lib/**/*.ts
+!db/**/*.ts
+!services/**/*.ts

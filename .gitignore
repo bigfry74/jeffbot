@@ -1,0 +1,7 @@
+node_modules
+.next
+.env
+*.log
+standalone
+scripts/*.ts
+!scripts/seed-jeff-mind.ts

@@ -1,0 +1,38 @@
+services:
+  funny-bot:
+    build: .
+    container_name: funny-bot
+    restart: always
+    ports:
+      - "3000:3000"
+    depends_on:
+      - db
+    env_file:
+      - .env
+    volumes:
+      - ./app:/app/app
+      - ./public:/app/public
+    # Connect to the database network
+    networks:
+      - bot-network
+
+  db:
+    image: ankane/pgvector:latest
+    container_name: funny-bot-db
+    restart: always
+    environment:
+      POSTGRES_USER: jeff
+      POSTGRES_PASSWORD: password123
+      POSTGRES_DB: jeff_memory
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - bot-network
+
+networks:
+  bot-network:
+
+volumes:
+  postgres_data:

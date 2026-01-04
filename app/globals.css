@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ensure the body doesn't override themed backgrounds */
+body {
+  margin: 0;
+  padding: 0;
+}
